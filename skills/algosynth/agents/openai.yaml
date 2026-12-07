@@ -1,0 +1,4 @@
+interface:
+  display_name: "AlgoSynth"
+  short_description: "Search assembly algorithms and verify Lean certificates"
+  default_prompt: "Use $algosynth to search for an equivalent assembly implementation, verify it with Lean, and measure its runtime."
