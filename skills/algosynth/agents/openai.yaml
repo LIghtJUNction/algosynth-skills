@@ -1,4 +1,4 @@
 interface:
   display_name: "AlgoSynth"
-  short_description: "Search assembly algorithms and verify Lean certificates"
-  default_prompt: "Use $algosynth to search for an equivalent assembly implementation, verify it with Lean, and measure its runtime."
+  short_description: "Search programs, calculus solutions and CUDA plans with Lean"
+  default_prompt: "Use $algosynth to search programs, bounded calculus solutions or CUDA strategies, verify the exact Lean evidence, and report results within a finite budget."
